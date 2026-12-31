@@ -36,12 +36,6 @@ Learn more about the test subject and discover her identity.
 ### Chapter 3 — The Surface
 Reach the outside world and discover the sky, clouds and daylight.
 
-## Screenshots
-
-<p align="center">
-  <!-- Add screenshots here -->
-</p>
-
 ## Installation
 
 Portal: Not a Lie supports two installation methods.
@@ -100,12 +94,6 @@ Apprenez-en davantage sur le sujet de test et découvrez son identité.
 
 ### Chapitre 3 — La Surface
 Atteignez le monde extérieur et découvrez le ciel, les nuages et la lumière du jour.
-
-## Captures d'écran
-
-<p align="center">
-  <!-- Ajouter les captures d'écran ici -->
-</p>
 
 ## Installation
 
