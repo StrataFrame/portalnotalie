@@ -1,0 +1,8 @@
+"UIPanorama.Music.Uncreative.Menu"
+{
+	"channel"	"CHAN_STATIC"
+	"volume"	"0.8"
+	"pitch"	    "PITCH_NORM"
+
+	"wave"	    "*#music/sp_a4_tb_trust_drop_b1.wav"
+}
