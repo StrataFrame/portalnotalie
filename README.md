@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Genre-Single--player-6750A4?style=flat&labelColor=EADDFF" alt="Single-player"/>
-  <img src="https://img.shields.io/badge/Engine-Portal%202%3A%20CE-625B71?style=flat&labelColor=E8DEF8" alt="P2CE"/>
-  <img src="https://img.shields.io/badge/Project-Fan--made-386A20?style=flat&labelColor=D7F5C4" alt="Fan-made"/>
+  <img src="https://img.shields.io/badge/Genre-Single--player-493B73?style=flat&labelColor=EADDFF" alt="Single-player"/>
+  <img src="https://img.shields.io/badge/Engine-Portal%202%3A%20CE-49454F?style=flat&labelColor=E8DEF8" alt="Portal 2 Community Edition"/>
+  <img src="https://img.shields.io/badge/Project-Fan--made-24532A?style=flat&labelColor=D7F5C4" alt="Fan-made"/>
 </p>
 
 ---
@@ -36,21 +36,21 @@ Explore the abandoned Aperture Science Enrichment Center, discover forgotten tes
 ## Chapters
 
 <details open>
-<summary><strong>Chapter 01 — The Awakening</strong></summary>
+<summary><strong>01 — The Awakening</strong></summary>
 
 Wake up and discover the current state of the Enrichment Center.
 
 </details>
 
 <details>
-<summary><strong>Chapter 02 — The Forgotten Subject</strong></summary>
+<summary><strong>02 — The Forgotten Subject</strong></summary>
 
 Learn more about the test subject and discover her identity.
 
 </details>
 
 <details>
-<summary><strong>Chapter 03 — The Surface</strong></summary>
+<summary><strong>03 — The Surface</strong></summary>
 
 Reach the outside world and discover the sky, clouds and daylight.
 
@@ -61,6 +61,8 @@ Reach the outside world and discover the sky, clouds and daylight.
 Portal: Not a Lie supports two installation methods.
 
 ### Standard Installation
+
+<sub>RECOMMENDED · NO ADDITIONAL FILES REQUIRED</sub>
 
 The mod can be installed directly in either of the following locations:
 
@@ -73,7 +75,9 @@ Simply place the `notalie` folder in the desired location.
 
 ### Optional Runtime
 
-An optional Runtime repository is also available.
+<sub>OPTIONAL · ALTERNATIVE INSTALLATION ENVIRONMENT</sub>
+
+An optional Runtime repository is also available:
 
 **Portal Not a Lie Runtime**
 
@@ -109,21 +113,21 @@ Explorez le Centre d'Enrichissement d'Aperture Science abandonné, découvrez le
 ## Chapitres
 
 <details open>
-<summary><strong>Chapitre 01 — The Awakening (Le Réveil)</strong></summary>
+<summary><strong>01 — The Awakening (Le Réveil)</strong></summary>
 
 Réveillez-vous et découvrez l'état actuel du Centre d'Enrichissement.
 
 </details>
 
 <details>
-<summary><strong>Chapitre 02 — The Forgotten Subject (Le Sujet Oublié)</strong></summary>
+<summary><strong>02 — The Forgotten Subject (Le Sujet Oublié)</strong></summary>
 
 Apprenez-en davantage sur le sujet de test et découvrez son identité.
 
 </details>
 
 <details>
-<summary><strong>Chapitre 03 — La Surface</strong></summary>
+<summary><strong>03 — La Surface</strong></summary>
 
 Atteignez le monde extérieur et découvrez le ciel, les nuages et la lumière du jour.
 
@@ -134,6 +138,8 @@ Atteignez le monde extérieur et découvrez le ciel, les nuages et la lumière d
 Portal: Not a Lie propose deux méthodes d'installation.
 
 ### Installation classique
+
+<sub>RECOMMANDÉE · AUCUN FICHIER SUPPLÉMENTAIRE REQUIS</sub>
 
 Le mod peut être installé directement dans l'un des emplacements suivants :
 
@@ -146,7 +152,9 @@ Il suffit de placer le dossier `notalie` dans l'emplacement souhaité.
 
 ### Runtime facultatif
 
-Un dépôt Runtime facultatif est également disponible.
+<sub>FACULTATIF · ENVIRONNEMENT D'INSTALLATION ALTERNATIF</sub>
+
+Un dépôt Runtime facultatif est également disponible :
 
 **Portal Not a Lie Runtime**
 
