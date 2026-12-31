@@ -1,7 +1,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".assets/logo_white.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset=".assets/logo.png"/>
     <img width="384" src=".assets/logo_black.svg" alt="Portal: Not a Lie Logo"/>
   </picture>
 </p>
