@@ -18,6 +18,7 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Status-In%20Development-493B73?style=flat&labelColor=EADDFF" alt="In Development"/>
   <img src="https://img.shields.io/badge/Genre-Single--player-493B73?style=flat&labelColor=EADDFF" alt="Single-player"/>
   <img src="https://img.shields.io/badge/Engine-Portal%202%3A%20CE-49454F?style=flat&labelColor=E8DEF8" alt="Portal 2 Community Edition"/>
   <img src="https://img.shields.io/badge/Project-Fan--made-24532A?style=flat&labelColor=D7F5C4" alt="Fan-made"/>
@@ -26,6 +27,12 @@
 ---
 
 # English
+
+> [!IMPORTANT]
+> **Portal: Not a Lie is currently in development.**
+>
+> The project is not yet available for public download.
+> Features, content and release plans are subject to change.
 
 ## About
 
@@ -58,34 +65,30 @@ Reach the outside world and discover the sky, clouds and daylight.
 
 ## Installation
 
-Portal: Not a Lie supports two installation methods.
+The installation instructions below describe the planned installation methods for the future public release.
 
 ### Standard Installation
 
-<sub>RECOMMENDED · NO ADDITIONAL FILES REQUIRED</sub>
-
-The mod can be installed directly in either of the following locations:
+The mod is designed to work directly in either of the following locations:
 
 - The root directory of Portal 2: Community Edition.
 - Steam's `sourcemods` directory.
 
 Simply place the `notalie` folder in the desired location.
 
-> No additional executable or SDK files are required.
+No additional executable or SDK files are required for this installation method.
 
 ### Optional Runtime
 
-<sub>OPTIONAL · ALTERNATIVE INSTALLATION ENVIRONMENT</sub>
-
-An optional Runtime repository is also available:
+An optional Runtime repository is also planned.
 
 **Portal Not a Lie Runtime**
 
-This repository contains an alternative directory structure, a dedicated executable and additional SDK-related files.
+This repository provides an alternative directory structure, a dedicated executable and additional SDK-related files.
 
 > **The Runtime repository is entirely optional.** It is not required to play Portal: Not a Lie.
 
-It can be useful for users who prefer a separate installation environment.
+It is intended for users who prefer a separate installation and development environment.
 
 ## Repositories
 
@@ -103,6 +106,12 @@ Portal and Portal 2 are trademarks of Valve Corporation.
 ---
 
 # Français
+
+> [!IMPORTANT]
+> **Portal: Not a Lie est actuellement en développement.**
+>
+> Le projet n'est pas encore disponible au téléchargement public.
+> Les fonctionnalités, le contenu et le calendrier de sortie sont susceptibles d'évoluer.
 
 ## À propos
 
@@ -135,34 +144,30 @@ Atteignez le monde extérieur et découvrez le ciel, les nuages et la lumière d
 
 ## Installation
 
-Portal: Not a Lie propose deux méthodes d'installation.
+Les instructions ci-dessous présentent les méthodes d'installation prévues pour la future version publique.
 
 ### Installation classique
 
-<sub>RECOMMANDÉE · AUCUN FICHIER SUPPLÉMENTAIRE REQUIS</sub>
-
-Le mod peut être installé directement dans l'un des emplacements suivants :
+Le mod est conçu pour fonctionner directement dans l'un des emplacements suivants :
 
 - À la racine du dossier d'installation de Portal 2: Community Edition.
 - Dans le dossier `sourcemods` de Steam.
 
 Il suffit de placer le dossier `notalie` dans l'emplacement souhaité.
 
-> Aucun exécutable supplémentaire ni fichier du SDK n'est nécessaire.
+Aucun exécutable supplémentaire ni fichier du SDK n'est nécessaire pour cette méthode d'installation.
 
 ### Runtime facultatif
 
-<sub>FACULTATIF · ENVIRONNEMENT D'INSTALLATION ALTERNATIF</sub>
-
-Un dépôt Runtime facultatif est également disponible :
+Un dépôt Runtime facultatif est également prévu.
 
 **Portal Not a Lie Runtime**
 
-Ce dépôt contient une organisation alternative des fichiers, un exécutable dédié ainsi que des fichiers supplémentaires liés au SDK.
+Ce dépôt propose une organisation alternative des fichiers, un exécutable dédié ainsi que des fichiers supplémentaires liés au SDK.
 
 > **Le dépôt Runtime est entièrement facultatif.** Il n'est absolument pas nécessaire pour jouer à Portal: Not a Lie.
 
-Il peut être utile aux utilisateurs qui préfèrent disposer d'un environnement d'installation séparé.
+Il est destiné aux utilisateurs qui préfèrent disposer d'un environnement d'installation et de développement séparé.
 
 ## Dépôts
 
