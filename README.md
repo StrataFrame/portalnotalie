@@ -2,17 +2,25 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".assets/logo.png"/>
-    <img width="384" src=".assets/logo_black.svg" alt="Portal: Not a Lie Logo"/>
+    <img width="384" src=".assets/logo_black.svg" alt="Portal: Not a Lie"/>
   </picture>
 </p>
 
+<h1 align="center">Portal: Not a Lie</h1>
+
 <p align="center">
-  <strong>An unofficial single-player modification for Portal 2: Community Edition.</strong>
+  An unofficial single-player modification for Portal 2: Community Edition.
 </p>
 
 <p align="center">
   <a href="#english">English</a> ·
   <a href="#français">Français</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Genre-Single--player-6750A4?style=flat&labelColor=EADDFF" alt="Single-player"/>
+  <img src="https://img.shields.io/badge/Engine-Portal%202%3A%20CE-625B71?style=flat&labelColor=E8DEF8" alt="P2CE"/>
+  <img src="https://img.shields.io/badge/Project-Fan--made-386A20?style=flat&labelColor=D7F5C4" alt="Fan-made"/>
 </p>
 
 ---
@@ -27,14 +35,26 @@ Explore the abandoned Aperture Science Enrichment Center, discover forgotten tes
 
 ## Chapters
 
-### Chapter 1 — The Awakening
+<details open>
+<summary><strong>Chapter 01 — The Awakening</strong></summary>
+
 Wake up and discover the current state of the Enrichment Center.
 
-### Chapter 2 — The Forgotten Subject
+</details>
+
+<details>
+<summary><strong>Chapter 02 — The Forgotten Subject</strong></summary>
+
 Learn more about the test subject and discover her identity.
 
-### Chapter 3 — The Surface
+</details>
+
+<details>
+<summary><strong>Chapter 03 — The Surface</strong></summary>
+
 Reach the outside world and discover the sky, clouds and daylight.
+
+</details>
 
 ## Installation
 
@@ -49,24 +69,26 @@ The mod can be installed directly in either of the following locations:
 
 Simply place the `notalie` folder in the desired location.
 
-No additional executable or SDK files are required.
+> No additional executable or SDK files are required.
 
 ### Optional Runtime
 
-An optional Runtime repository is also available:
+An optional Runtime repository is also available.
 
 **Portal Not a Lie Runtime**
 
 This repository contains an alternative directory structure, a dedicated executable and additional SDK-related files.
 
-The Runtime repository is entirely optional and is not required to play the mod.
+> **The Runtime repository is entirely optional.** It is not required to play Portal: Not a Lie.
 
 It can be useful for users who prefer a separate installation environment.
 
 ## Repositories
 
-- **Mod Repository:** Portal: Not a Lie game files.
-- **Runtime Repository:** Optional executable and SDK environment.
+| Repository | Description |
+|:--|:--|
+| Mod Repository | Portal: Not a Lie game files |
+| Runtime Repository | Optional executable and SDK environment |
 
 ## Credits and Disclaimer
 
@@ -86,14 +108,26 @@ Explorez le Centre d'Enrichissement d'Aperture Science abandonné, découvrez le
 
 ## Chapitres
 
-### Chapitre 1 — The Awakening (Le Réveil)
+<details open>
+<summary><strong>Chapitre 01 — The Awakening (Le Réveil)</strong></summary>
+
 Réveillez-vous et découvrez l'état actuel du Centre d'Enrichissement.
 
-### Chapitre 2 — The Forgotten Subject (Le Sujet Oublié)
+</details>
+
+<details>
+<summary><strong>Chapitre 02 — The Forgotten Subject (Le Sujet Oublié)</strong></summary>
+
 Apprenez-en davantage sur le sujet de test et découvrez son identité.
 
-### Chapitre 3 — La Surface
+</details>
+
+<details>
+<summary><strong>Chapitre 03 — La Surface</strong></summary>
+
 Atteignez le monde extérieur et découvrez le ciel, les nuages et la lumière du jour.
+
+</details>
 
 ## Installation
 
@@ -108,24 +142,26 @@ Le mod peut être installé directement dans l'un des emplacements suivants :
 
 Il suffit de placer le dossier `notalie` dans l'emplacement souhaité.
 
-Aucun exécutable supplémentaire ni fichier du SDK n'est nécessaire.
+> Aucun exécutable supplémentaire ni fichier du SDK n'est nécessaire.
 
 ### Runtime facultatif
 
-Un dépôt Runtime facultatif est également disponible :
+Un dépôt Runtime facultatif est également disponible.
 
 **Portal Not a Lie Runtime**
 
 Ce dépôt contient une organisation alternative des fichiers, un exécutable dédié ainsi que des fichiers supplémentaires liés au SDK.
 
-Le dépôt Runtime est entièrement facultatif et n'est absolument pas nécessaire pour jouer au mod.
+> **Le dépôt Runtime est entièrement facultatif.** Il n'est absolument pas nécessaire pour jouer à Portal: Not a Lie.
 
 Il peut être utile aux utilisateurs qui préfèrent disposer d'un environnement d'installation séparé.
 
 ## Dépôts
 
-- **Dépôt du mod :** fichiers du jeu Portal: Not a Lie.
-- **Dépôt Runtime :** environnement facultatif contenant l'exécutable et les fichiers du SDK.
+| Dépôt | Description |
+|:--|:--|
+| Dépôt du mod | Fichiers du jeu Portal: Not a Lie |
+| Dépôt Runtime | Environnement facultatif contenant l'exécutable et les fichiers du SDK |
 
 ## Crédits et avertissement
 
